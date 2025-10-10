@@ -1,58 +1,39 @@
-🧩 Skills Integration Challenge – Networking Configuration Project
 📘 Overview
 
-This project demonstrates practical networking configuration skills using Cisco Packet Tracer.
-It covers essential areas such as IPv4 and IPv6 addressing, router and switch configuration, enhanced login security, SSH setup, and DNS configuration.
-The task was completed successfully with a score of 128/128, indicating all configurations were correct.
-
-⚙️ Configuration Tasks
-
-The project includes the following configuration areas:
-
+This project represents my hands-on practice in configuring and securing a small network using Cisco Packet Tracer assigned to me by my Instrustor Ms Terry Muthoni WTF Class of 2025/2026
+Through this exercise, I applied my knowledge of IPv4 and IPv6 addressing, subnetting, router and switch configuration, SSH setup, and login security.
+I successfully completed the challenge with a perfect score of 128/128, confirming that all configurations were correct.
+⚙️ What I Configured
 🖥️ Network Setup
 
-Configured default gateways for IPv4 and IPv6
+I configured the default gateways for both IPv4 and IPv6.
+I assigned IP addresses to interfaces and verified link-local and prefix length values.
+I ensured proper connectivity between all network devices.
 
-Assigned IP addresses to interfaces
-
-Verified link-local and prefix length parameters
-
-📡 Router Configuration (R1)
-
-Set up GigabitEthernet interfaces with correct IPv4 and IPv6 addresses
-
-Enabled SSH for secure remote access
-
-Configured Banner MOTD and Enable Secret for security
-
-Added DNS and domain lookup settings
+📡 Router and Switch Configuration (R1)
+I configured the GigabitEthernet interfaces with correct IPv4 and IPv6 addresses.
+I enabled SSH for secure remote access.
+I created a Banner MOTD message and set an Enable Secret password for device security.
+I also configured DNS settings and domain lookup for name resolution.
 
 🔐 Enhanced Login Security
+I implemented login blocking to protect against repeated failed login attempts.
+I set the duration and period parameters for account lockouts.
+I restricted device access to SSH only, ensuring a more secure environment.
 
-Implemented login blocking for failed attempts
+🧠 Skills I Demonstrated
+IPv4 and IPv6 addressing and subnetting
+Router and switch interface configuration
+Default gateway and DNS setup
+SSH and secure remote management
+Login security and user access control
+Network troubleshooting and verification
 
-Configured duration and period parameters for login lockout
-
-Ensured secure access through SSH only
-🧠 Skills Demonstrated
-
-IP Addressing and Subnetting (IPv4/IPv6)
-
-Router and Switch Interface Configuration
-
-Default Gateway and DNS Setup
-
-SSH and Secure Login Configuration
-
-Troubleshooting and Verification of Network Connectivity
-
-📂 File Information
-
+📂 File Details
 File Name: Ejiro Jessica Jaboro Individual Task_skills-integration-challenge.pkt
-Platform: Cisco Packet Tracer
-Author: Ejiro Jessica Jaboro
+Tool Used: Cisco Packet Tracer
+Completed By: Ejiro Jessica Jaboro
 
-✅ Outcome
-
-All assessment items were correctly configured and verified.
-The project demonstrates full understanding of core network device setup, address management, and security best practices.
+✅ Final Outcome
+I’m proud to have completed this Skills Integration Challenge with full marks.
+This task strengthened my understanding of network device setup, addressing schemes, and security best practices, all of which are fundamental skills for a network administrator or SOC analyst.
